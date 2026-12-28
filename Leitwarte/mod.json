@@ -1,0 +1,18 @@
+{
+  "id": "Leitwarte",
+  "name": "Leitwarte",
+  "version": "1.0.0",
+  "author": "Zodiac",
+  "description": "[h2]Control room for your data center[/h2][list][*][b]List:[/b] all racks, mainframes and storage in one window. Rename many at once, change mode, group and power with a preview first[*][b]Map:[/b] your hall with every real cable, socket by socket: power, network, water, drain and coolant[*][b]Problems:[/b] finds devices that do not run, missing cables and full splitters[*][b]Outage:[/b] shows what would fail without a device, nothing happens in the game[*][b]Search:[/b] type a name and the map jumps there[/list]Open it with the Home key. English and German.",
+  "descriptions": {
+    "de": "[h2]Der Kontrollraum für dein Rechenzentrum[/h2][list][*][b]Liste:[/b] alle Racks, Mainframes und Speicher in einem Fenster. Viele auf einmal umbenennen, Modus, Gruppe und An/Aus ändern, immer erst mit Vorschau[*][b]Karte:[/b] deine Halle mit jeder echten Leitung, Buchse für Buchse: Strom, Netzwerk, Wasser, Abwasser und Kühlmittel[*][b]Probleme:[/b] findet Geräte, die nicht laufen, fehlende Leitungen und volle Verteiler[*][b]Ausfall:[/b] zeigt, was ohne ein Gerät ausfallen würde, im Spiel passiert nichts[*][b]Suche:[/b] Name eintippen und die Karte springt hin[/list]Öffnen mit der Taste Pos1. Deutsch und Englisch."
+  },
+  "min_modkit": "0.9.1",
+  "multiplayer": "host_only",
+  "settings": [
+    { "key": "key", "type": "key", "default": "HOME", "label": { "en": "Menu key", "de": "Taste" } },
+    { "key": "ctrl", "type": "bool", "default": false, "label": { "en": "Hold Ctrl", "de": "Strg dazu halten" } },
+    { "key": "language", "type": "choice", "default": "auto", "label": { "en": "Language", "de": "Sprache" },
+      "options": [ { "value": "auto", "label": { "en": "Like the game", "de": "Wie im Spiel" } }, { "value": "de", "label": "Deutsch" }, { "value": "en", "label": "English" } ] }
+  ]
+}
