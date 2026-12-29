@@ -1,7 +1,7 @@
 {
   "id": "Leitwarte",
   "name": "Leitwarte",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Zodiac",
   "description": "[h2]Control room for your data center[/h2][list][*][b]List:[/b] all racks, mainframes and storage in one window. Rename many at once, change mode, group and power with a preview first[*][b]Map:[/b] your hall with every real cable, socket by socket: power, network, water, drain and coolant[*][b]Problems:[/b] finds devices that do not run, missing cables and full splitters[*][b]Outage:[/b] shows what would fail without a device, nothing happens in the game[*][b]Search:[/b] type a name and the map jumps there[/list]Open it with the Home key. English and German.",
   "descriptions": {

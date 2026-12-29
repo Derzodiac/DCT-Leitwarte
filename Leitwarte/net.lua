@@ -12,7 +12,7 @@ local KNOWN = {
 }
 -- Aufgabe eines Geräts, das hier nicht steht: nach dem, was es außer Strom und Netzwerk an Buchsen hat
 local BY_PORT = { { 6, "high" }, { 7, "medium" }, { 5, "cooling" }, { 3, "water" }, { 4, "drain" } }
-local STACK = { "Distributor", "Switch%d", "Manifold", "Collector", "Combiner", "PowerStrip" }
+local STACK = { "Distributor", "NetworkSwitch", "Switch%d", "Manifold", "Collector", "Combiner", "PowerStrip" }
 
 local function add(t, key, v) t[key] = t[key] or {}; table.insert(t[key], v) end
 
